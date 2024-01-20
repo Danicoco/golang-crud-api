@@ -1,2 +1,4 @@
-.env
 .air.toml
+tmp/
+config.bat
+node_modules
